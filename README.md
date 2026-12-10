@@ -1,18 +1,8 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=065535&height=200&section=header&text=&fontSize=45&fontAlign=66&fontAlignY=30&animation=fadeIn&fontColor=fff5d7)
 
-<!-- 안녕하세요 백엔드 개발자 영식입니다 :) 
- -->
+## 안녕하세요, 백엔드 개발자 영식입니다 👋
 
-# Skills ⌨️
-<img src="https://img.shields.io/badge/Spring-black?style=for-the-badge&logo=Spring&logoColor=#6DB33F"/> <img src="https://img.shields.io/badge/Java-red?style=for-the-badge&logo=Java&logoColor=#6DB33F"/> <img src="https://img.shields.io/badge/MySql-white?style=for-the-badge&logo=MySQL&logoColor=#4479A1"/> <img src="https://img.shields.io/badge/Oracle-orange?style=for-the-badge&logo=Oracle&logoColor=#F80000"/>  <img src="https://img.shields.io/badge/JavaScript-blue?style=for-the-badge&logo=JavaScript&logoColor=#F7DF1E"/> 
-<br>
+웹 서비스를 구축하고 운영하는 Java/Spring 개발자입니다.
 
-# Writing 📝
-<img src="https://img.shields.io/badge/Notion-lightgrey?style=for-the-badge&logo=Notion&logoColor=#000000"/><a href="https://iwantbedeveloper.tistory.com/"><img src="https://img.shields.io/badge/Blog-yellow?style=for-the-badge&logo=Tistory&logoColor=#000000"/></a>
-
-<br>
-<br>
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yeongsik&show_icons=true&theme=gruvbox)
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=youngsik0266)](https://solved.ac/youngsik0266/)
+### Tech
+<img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/JPA·QueryDSL-59666C?style=flat-square&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
